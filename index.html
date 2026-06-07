@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Netflix Clone</title>
+
+
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+      background:black;
+      color:white;
+      font-family:Arial, sans-serif;
+    }
+
+    .container{
+      position:relative;
+      height:100vh;
+      width:100%;
+      overflow:hidden;
+    }
+
+    .banner{
+      width:100%;
+      height:100vh;
+      object-fit:cover;
+      filter:brightness(35%);
+      border-style: groove;
+      border-width: 10px;
+      border-color: #776288;
+    }
+
+
+    .navbar{
+      position:absolute;
+      top:20px;
+      left:0;
+      width:100%;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:0 100px;
+      z-index:10;
+    }
+
+    .logo{
+      font-family:'Bebas Neue', sans-serif;
+      font-size:70px;
+      color:#E50914;
+      letter-spacing:2px;
+    }
+
+    .right{
+      display:flex;
+      gap:15px;
+      align-items:center;
+    }
+
+    select{
+      padding:8px 15px;
+      background:rgba(0,0,0,0.7);
+      color:white;
+      border:1px solid gray;
+      border-radius:5px;
+      font-size:16px;
+    }
+
+    .signin{
+      background:#E50914;
+      color:white;
+      border:none;
+      padding:9px 18px;
+      border-radius:5px;
+      cursor:pointer;
+      font-weight:bold;
+    }
+
+    .signin:hover{
+      background:red;
+    }
+
+
+    .content{
+      position:absolute;
+      top:50%;
+      left:50%;
+      transform:translate(-50%,-50%);
+      text-align:center;
+      width:100%;
+      padding:20px;
+    }
+
+    .content h1{
+      font-size:75px;
+      font-weight:900;
+      line-height:85px;
+    }
+
+    .content h3{
+      margin-top:20px;
+      font-size:30px;
+    }
+
+    .content p{
+      margin-top:25px;
+      font-size:22px;
+    }
+
+
+
+    .email-box{
+      margin-top:30px;
+      display:flex;
+      justify-content:center;
+      gap:10px;
+      flex-wrap:wrap;
+    }
+
+    .email-box input{
+      width:400px;
+      padding:18px;
+      font-size:18px;
+      border:1px solid gray;
+      border-radius:5px;
+      background:rgba(0,0,0,0.6);
+      color:white;
+      outline:none;
+    }
+
+    .email-box button{
+      background:#E50914;
+      color:white;
+      border:none;
+      padding:15px 30px;
+      font-size:28px;
+      font-weight:bold;
+      border-radius:5px;
+      cursor:pointer;
+    }
+
+    .email-box button:hover{
+      background:red;
+    }
+
+
+    .second-section{
+      background:black;
+      padding:80px;
+    }
+
+    .heading{
+      font-size:40px;
+      margin-bottom:40px;
+    }
+
+    .reasons{
+      display:flex;
+      justify-content:center;
+      gap:25px;
+      flex-wrap:wrap;
+    }
+
+    .box{
+      width:250px;
+      min-height:220px;
+      padding:30px;
+      border-radius:20px;
+
+      background:linear-gradient(
+      to bottom,
+      #1e1b4b,
+      #3b0764
+      );
+
+      transition:0.3s;
+    }
+
+    .box:hover{
+      transform:translateY(-10px);
+    }
+
+    .box h1{
+      font-size:30px;
+      margin-bottom:25px;
+    }
+
+    .box h2{
+      font-size:18px;
+      font-weight:normal;
+      color:#d1d1d1;
+      line-height:30px;
+    }
+    .list{
+        font-size: 18px;
+        font-style: italic;
+    }
+    video{
+        height: 500px;
+        width: 500px;
+        align-content: center;
+        transition: all;
+        position: relative;
+
+    }
+    img{
+        position: absolute;
+    }
+  </style>
+</head>
+
+<body>
+
+
+
+  <div class="container">
+
+    
+
+    <img src="banner.jpg" class="banner" alt="Banner">
+
+    
+    <div class="navbar">
+
+      <div class="logo">
+        NETFLIX
+      </div>
+
+      <div class="right">
+
+        <select>
+          <option>English</option>
+          <option>Hindi</option>
+        </select>
+
+        <button class="signin">
+          Sign In
+        </button>
+
+      </div>
+
+    </div>
+
+
+
+    <div class="content">
+
+      <h1>
+        Unlimited movies,<br>
+        shows and more
+      </h1>
+
+      <h3>
+        Starts at ₹149. Cancel anytime.
+      </h3>
+
+      <p>
+        Ready to watch? Enter your email to create or restart your membership.
+      </p>
+
+
+      <div class="email-box">
+
+        <input type="email" placeholder="Email address">
+
+        <button>
+          Get Started >
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="second-section">
+
+    <h1 class="heading">
+      More reasons to join
+    </h1>
+
+    <div class="reasons">
+
+
+      <div class="box">
+
+        <h1>
+          Enjoy on your TV
+        </h1>
+
+        <h2>
+          Watch on smart TVs, PlayStation, Xbox,
+          Chromecast, Apple TV, Blu-ray players
+          and more.
+        </h2>
+
+      </div>
+
+    
+
+      <div class="box">
+
+        <h1>
+          Download your shows to watch offline
+        </h1>
+
+        <h2>
+          Save your favourites easily and always
+          have something to watch.
+        </h2>
+
+      </div>
+
+
+
+      <div class="box">
+
+        <h1>
+          Watch everywhere
+        </h1>
+
+        <h2>
+          Stream unlimited movies and TV shows
+          on your phone, tablet, laptop and TV.
+        </h2>
+
+      </div>
+
+
+      <div class="box">
+
+        <h1>
+          Create profiles for kids
+        </h1>
+
+        <h2>
+          Send kids on adventures with their
+          favourite characters in a space made
+          just for them.
+        </h2>
+      </div>
+
+    </div>
+
+  </div>
+  <div>
+    <h2>Questions? Call 000-800-919-1743</h2>
+    <li>
+
+    </li>
+    <li>
+        Help Centre
+<li class="list">Account</li>
+<li class="list">Media Centre</li>
+<li class="list">Investor Relations</li>
+<li class="list">Jobs</li>
+<li class="list">Ways to Watch</li>
+<li class="list">Terms of Use</li>
+<li class="list">Privacy</li>
+<li class="list">Cookie Preferences</li>
+<li class="list">Corporate Information</li>
+<li class="list">Contact Us</li>
+<li class="list">Speed Test</li>
+<li class="list">Legal Notices</li>
+<li class="list">Only on Netflix</li>
+    </li>
+<select>
+          <option>English</option>
+          <option>Hindi</option>
+        </select>
+
+</div>
+</body>
+</html>
